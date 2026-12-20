@@ -1,0 +1,57 @@
+{
+  "nomeServer": "Morangos Roleplay",
+  "botId": "1022284297467596850",
+  "serverId": "946808929915125800",
+  "footerText": "Morangos Roleplay",
+  "feedMembers": "1022277896406044702",
+  "cargoInicial": "946808929927712808",
+  "ticket": {
+    "canalAbertura": "951284081327489084",
+    "cargoSuporte": "946808929940299812",
+    "canalLogs": "951284216031764530",
+    "categoriaCompras": "946808931295043588",
+    "categoriaDuvidas": "946808931295043588",
+    "categoriaSuporte": "946808931295043588"
+  },
+  "whiteListForm": {
+    "canalAbertura": "946808929948667971",
+    "canalEntrevista": "946808931458637933",
+    "cargoSuporte": "946808929940299807",
+    "cargoSet": "992789207833649165",
+    "cargoEntrevista": "946808929915125808",
+    "cargoRemover": "946808929927712808",
+    "categoriaForm": "950454039294902272",
+    "categoriaAprovacao": "950454039294902272",
+    "canalRevisao": "1023592890024337539",
+    "canalResultadoAprovacao": "1022280656497147914",
+    "canalResultadoReprovacao": "1022280612117221406",
+    "canalConnect": "946808930221322287"
+  },
+  "integracaoBaseFX": {
+    "ingame": "946808929940299813"
+  },
+  "baseFx": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "REPLACE_ME",
+    "database": "creative",
+    "waitForConnections": true,
+    "connectionLimit": 10,
+    "queueLimit": 0,
+    "supportBigNumbers": true,
+    "bigNumberStrings": true
+  },
+  "baseBot": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "REPLACE_ME",
+    "database": "bot_server",
+    "waitForConnections": true,
+    "connectionLimit": 10,
+    "queueLimit": 0,
+    "supportBigNumbers": true,
+    "bigNumberStrings": true
+  }
+}

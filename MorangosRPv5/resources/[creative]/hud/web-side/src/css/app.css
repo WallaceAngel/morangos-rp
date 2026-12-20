@@ -1,0 +1,673 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+* {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  outline: none;
+  user-select: none;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/*
+=========================================
+  Logo
+=========================================
+*/
+@keyframes creative {
+
+  10%,
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+#displayLogo {
+  margin: 3vh auto;
+  width: 11vh;
+  opacity: 0.7;
+  /*animation: creative 10s ease-out infinite;*/
+  background: url("../img/morangosrp.png") no-repeat;
+  background-size: 11vh 11vh;
+}
+
+/*
+=========================================
+  Player Hud
+=========================================
+*/
+
+.playerHud {
+  position: absolute;
+  bottom: 1vh;
+  right: 1.5vh;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: center;
+  box-shadow: -1px 5px 50px 50px rgba(0, 0, 0, 0.24), inset -1px 5px 50px 50px rgba(0, 0, 0, 0.24);
+}
+
+.playerHud .circle {
+  margin-left: 8px;
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  color: #fff;
+  font-size: 12px;
+  border-radius: 100%;
+  margin-bottom: 5px;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+}
+
+.playerHud .circle i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.wantedRepose {
+  font-size: 10px;
+  margin-left: 5px;
+  color: #fff;
+  padding: 5px;
+  display: flex;
+  font-weight: 600;
+  letter-spacing: 1px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-radius: 5px;
+  padding-bottom: 5px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 17, 17, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  animation: PULSE 1s infinite; 
+}
+
+.wantedRepose i {
+  font-size: 22px;
+}
+
+@keyframes PULSE{
+  0% {color:rgb(255, 255, 255);}	
+  20% {color:rgb(255, 0, 0);}	
+ 100% {color: rgb(255, 255, 255);}
+}
+
+.microphone {
+  margin-left: 5px;
+  color: #fff;
+  padding: 5px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  border-radius: 5px;
+  padding-bottom: 5px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 17, 17, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.microphone i {
+  font-size: 22px;
+}
+
+.microphone .micStatus {
+  width: 12px;
+  height: 12px;
+  margin-left: 2px;
+  border-radius: 100%;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.microphone .activeMic {
+  color: #00a551;
+}
+
+.microphone::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  height: 70%;
+  width: 2px;
+  border-radius: 30px;
+  background-color: #00a551;
+}
+
+/*
+=========================================
+  Velocimeter
+=========================================
+*/
+
+.velocimeterHud {
+  position: absolute;
+  right: 5vh;
+  bottom: 6vh;
+  display: flex;
+  color: #fff;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: -1px 5px 50px 50px rgba(0, 0, 0, 0.24), inset -1px 5px 50px 50px rgba(0, 0, 0, 0.24);
+}
+
+.velocimeterHud .carMarch {
+  position: relative;
+  top: -3px;
+  display: flex;
+  align-items: center;
+}
+
+.velocimeterHud .carMarch small {
+  font-size: 10px;
+  font-weight: 500;
+  color: #ffffff63;
+}
+
+.velocimeterHud .carMarch div {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  margin: 0 6px;
+  font-size: 10px;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #00a551;
+}
+
+.velocimeterHud h1 {
+  width: 80px;
+  font-size: 40px;
+  margin-top: -4px;
+  margin-bottom: -6px;
+  text-align: center;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.velocimeterHud h1 b {
+  color: #fff;
+}
+
+.velocimeterHud span {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.velocimeterHud .carInfo {
+  position: relative;
+  left: -10px;
+  font-size: 10px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.velocimeterHud .carInfo img {
+  margin: 0 5px;
+  max-width: 14px;
+}
+
+.velocimeterHud .carInfo img:nth-child(1) {
+  position: relative;
+  top: -1px;
+}
+
+.velocimeterHud .carInfo .desativateBelt {
+  animation: lightBelt infinite 1s ease-in;
+}
+
+.velocimeterHud .carInfo .activeBelt {
+  filter: invert(34%) sepia(80%) saturate(1382%) hue-rotate(125deg) brightness(99%) contrast(101%);
+}
+
+.velocimeterHud .carInfo .desativateLight {
+  filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%);
+}
+
+.velocimeterHud .carInfo .activeLight {
+  animation: lightBlink infinite 1s ease-in;
+}
+
+@keyframes lightBelt {
+  0% {
+    filter: invert(14%) sepia(75%) saturate(6918%) hue-rotate(4deg) brightness(107%) contrast(123%);
+  }
+
+  50% {
+    filter: invert(14%) sepia(75%) saturate(6918%) hue-rotate(4deg) brightness(107%) contrast(123%);
+  }
+
+  51% {
+    filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%)
+  }
+
+  100% {
+    filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%)
+  }
+}
+
+@keyframes lightBlink {
+  0% {
+    filter: invert(34%) sepia(80%) saturate(1382%) hue-rotate(125deg) brightness(99%) contrast(101%);
+  }
+
+  50% {
+    filter: invert(34%) sepia(80%) saturate(1382%) hue-rotate(125deg) brightness(99%) contrast(101%);
+  }
+
+  51% {
+    filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%)
+  }
+
+  100% {
+    filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%)
+  }
+}
+
+.progress-speed-red {
+  filter: brightness(0) saturate(100%) invert(11%) sepia(80%) saturate(5500%) hue-rotate(14deg) brightness(98%) contrast(128%);
+}
+
+.lockcar {
+  filter: invert(100%) sepia(14%) saturate(7438%) hue-rotate(179deg) brightness(110%) contrast(89%);
+  max-width: 16px !important;
+}
+
+.activeLockcar {
+  filter: invert(34%) sepia(80%) saturate(1382%) hue-rotate(125deg) brightness(99%) contrast(101%) !important;
+}
+
+.velocimeterHud .circle {
+  position: absolute;
+  top: 40%;
+  left: 10px;
+  transform: translate(0, -50%) scale(3.5);
+}
+
+.velocimeterHud .carFuel {
+  position: absolute;
+  left: -70px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.velocimeterHud .carFuel span {
+  position: relative;
+  left: -5px;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 7px;
+}
+
+.velocimeterHud .carFuel i {
+  font-size: 10px;
+  position: relative;
+  left: -5px;
+}
+
+.velocimeterHud .carFuel .fuelCircle {
+  position: absolute;
+  left: -8px;
+  transform: rotate(20deg) scale(2.2);
+}
+
+.velocimeterHud .carFuel span b {
+  opacity: .5;
+}
+
+.velocimeterHud .engineCircle {
+  position: absolute;
+  bottom: 2px;
+  right: -45px;
+  zoom: .7;
+}
+
+.velocimeterHud .engineCircle i {
+  position: absolute;
+  left: 51%;
+  top: 45%;
+  font-size: 18px;
+  transform: translate(-50%, -50%);
+}
+
+.velocimeterHud .nitroCircle {
+  position: absolute;
+  bottom: 15px;
+  right: 160px;
+  zoom: .7;
+}
+
+.velocimeterHud .nitroCircle svg {
+  position: absolute;
+  left: 51%;
+  top: 45%;
+  font-size: 18px;
+  transform: translate(-50%, -50%);
+}
+
+.outer {
+  -webkit-transform: rotate(130deg);
+  -ms-transform: rotate(130deg);
+  transform: rotate(130deg) scale(.9);
+  -webkit-transform-origin: 50% 50%;
+  -ms-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+}
+
+.progress {
+  -webkit-transition: 0.35s stroke-dashoffset;
+  -o-transition: 0.35s stroke-dashoffset;
+  transition: 0.35s stroke-dashoffset;
+  -webkit-transform: rotate(130deg);
+  -ms-transform: rotate(130deg);
+  transform: rotate(130deg) scale(.9);
+  -webkit-transform-origin: 50% 50%;
+  -ms-transform-origin: 50% 50%;
+  transform-origin: 50% 50%;
+}
+
+/*
+=========================================
+  Server Info
+=========================================
+*/
+
+.serverInfos {
+  position: absolute;
+  top: 5vh;
+  right: 1.5vh;
+  display: flex;
+  align-items: center;
+}
+
+.serverInfos .item {
+  position: relative;
+  color: #fff;
+  font-size: 9px;
+  display: flex;
+  padding: 10px;
+  font-weight: 600;
+  margin-left: 10px;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  background-color: rgba(17, 17, 17, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.hourItem {
+  width: 80px;
+}
+
+.serverInfos .item::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  height: 70%;
+  width: 2px;
+  border-radius: 30px;
+  background-color: #00a551;
+}
+
+.serverInfos .item .icon {
+  position: relative;
+  display: flex;
+  font-size: 12px;
+  margin-right: 7px;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+}
+
+.serverInfos .item span {
+  position: relative;
+  font-size: 10px;
+}
+
+.location b {
+  color: #00a551;
+  font-weight: 600;
+}
+
+/*
+=========================================
+  Server Audio
+=========================================
+*/
+
+.serverInfos2 {
+  position: absolute;
+  top: 9vh;
+  right: 1.5vh;
+  display: flex;
+  align-items: center;
+}
+
+.serverInfos2 test {
+  display: flex;
+  margin-right: 5px;
+  margin-left: 3px;
+}
+
+.serverInfos2 .item .icon {
+  position: relative;
+  display: flex;
+  font-size: 12px;
+  margin-right: 7px;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+}
+
+@media screen and (max-height: 900px) {
+  .serverInfos2 {
+    position: absolute;
+    top: 9.6vh;
+    right: 1.5vh;
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media screen and (max-height: 800px) {
+  .serverInfos2 {
+    position: absolute;
+    top: 10.5vh;
+    right: 1.5vh;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/*
+=========================================
+  SVG CIRCLE
+=========================================
+*/
+
+.svgCircle {
+  height: 50px;
+  width: 50px;
+}
+
+.svgCircle circle {
+  fill: none;
+  stroke-width: 3px;
+  stroke-dasharray: 113;
+  transition: all .5s;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.circleFill {
+  stroke-dashoffset: 100;
+}
+
+.circleBack {
+  stroke: #ffffff32;
+  stroke-width: 3.2px;
+}
+
+.lifeFill {
+  stroke: rgba(53, 133, 77, .95);
+  stroke-dashoffset: 100;
+}
+
+.shieldFill {
+  stroke: rgba(165, 43, 66, .95);
+  stroke-dashoffset: 100;
+}
+
+.foodFill {
+  stroke: rgba(204, 112, 22, .95);
+  stroke-dashoffset: 100;
+}
+
+.waterFill {
+  stroke: rgba(64, 116, 187, .95);
+  stroke-dashoffset: 100;
+}
+
+.stressFill {
+  stroke: rgba(112, 78, 136, .95);
+  stroke-dashoffset: 100;
+}
+
+.engineFill {
+  stroke: #00a551;
+  stroke-dashoffset: 100;
+}
+
+.nitroFill {
+  stroke: #00a551;
+  stroke-dashoffset: 100;
+}
+
+#movieTop {
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 12%;
+  display: none;
+  background: #000;
+  position: absolute !important;
+}
+
+#movieBottom {
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 12vw;
+  display: none;
+  background: #000;
+  position: absolute !important;
+}
+
+#hoodDisplay {
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: none;
+  background: #000;
+  position: absolute !important;
+}
+
+#Mumble {
+  color: #ccc;
+  display: flex;
+  padding: 15px 0;
+  letter-spacing: 2px;
+  justify-content: center;
+  background: rgba(15, 15, 15, .75);
+  position: absolute;
+  width: 100%;
+  margin-top: 0px;
+}
+
+.progress-container {
+  display: none;
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: end;
+  -ms-flex-align: end;
+  align-items: flex-end;
+}
+
+.progress-container div {
+  border-radius: 100%;
+  box-shadow: -1px 5px 20px 20px rgb(0 0 0 / 25%), inset -1px 5px 20px 20px rgb(0 0 0 / 25%)
+}
+.progress-container svg {
+  margin-bottom: 2vh;
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg);
+  transform-box: fill-box;
+  -webkit-transform-origin: center;
+  transform-origin: center;
+  border-radius: 100%;
+  animation: pulse-green 2s infinite;
+}
+
+.progress-container .backdrop-circle {
+  stroke-width: 6px;
+  stroke: rgba(180, 180, 180, 0.75);
+  stroke-linecap: round;
+  fill: none;
+}
+
+.progress-container .progress-circle {
+  stroke-width: 6px;
+  stroke: #00813e;
+  stroke-linecap: none;
+  fill: none;
+  stroke-dasharray: 169.646, 169.646;
+  stroke-dashoffset: 169.646;
+}
+
+@keyframes pulse-green {
+	0% {
+		transform: scale(1.15) rotate(-90deg);
+		box-shadow: 0 0 0 0 #00a551;
+	}
+
+	70% {
+		transform: scale(1) rotate(-90deg);
+		box-shadow: 0 0 0 8px rgba(142, 68, 173, 0);
+	}
+
+	100% {
+		transform: scale(1.15) rotate(-90deg);
+		box-shadow: 0 0 0 0 rgba(142, 68, 173, 0);
+	}
+}

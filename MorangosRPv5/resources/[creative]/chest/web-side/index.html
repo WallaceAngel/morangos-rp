@@ -1,0 +1,72 @@
+<html>
+<head>
+	<meta charset="UTF-8">
+	<script src="nui://game/ui/jquery.js"></script>
+	<script src="https://code.jquery.com/ui/1.13.0/jquery-ui.min.js" integrity="sha256-hlKLmzaRlE8SCJC1Kw8zoUbU8BxA+8kR3gseuKfMjxA=" crossorigin="anonymous"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v6.0.0-beta3/css/all.css">
+	<link href="nui://inventory/web-side/css.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+
+	<main>
+		<div class="inventory">
+			<inventory class="left">
+				<header>
+					<div class="inventory-title">
+						<h1>inventário <span>principal</span></h1>
+						<small>Atente-se a durabilidade dos itens.</small>
+					</div>
+					<div class="inventory-weight">
+						<h2>peso</h2>
+						<span id="weightTextLeft"></span>
+						
+						<svg class="weightProgress" width="50" height="50">
+							<circle class="outer" stroke="#FFFFFF" stroke-width="2.2" style="stroke-opacity: 0.2;" fill="transparent" r="18" cx="26" cy="26" stroke-dasharray="45.5 90" stroke-dashoffset="0"/>
+							<circle class="progress progress-weight" stroke="#00a551" stroke-width="2.2" style="stroke-opacity: 1;" fill="transparent" r="18" cx="26" cy="26" stroke-dasharray="45.5 90" stroke-dashoffset="0"/>
+							<defs>
+								<linearGradient id="gradient">
+									<stop offset="30%" stop-color="#ffff" />
+									<stop offset="100%" stop-color="#fff" />
+								</linearGradient>
+							</defs>
+						</svg>
+					</div>
+				</header>
+				<section class="invLeft"></section>
+			</inventory>
+		</div>
+		<inventoryActions>
+			<input class="amount" placeholder="QTD" type="number" onChange="if (this.value.length >= 9 || this.value < 0) this.value = 0;" />
+		</inventoryActions>
+		<div class="inventory">
+			<inventory class="right">
+				<header>
+					<div class="inventory-title">
+						<h1>inventário <span>secundário</span></h1>
+						<small>Essencial para proteger os seus itens.</small>
+					</div>
+					<div class="inventory-weight">
+						<h2>PESO</h2>
+						<span id="weightTextRight"></span>
+
+						<svg class="weightProgress" width="50" height="50">
+							<circle class="outer" stroke="#FFFFFF" stroke-width="2.2" style="stroke-opacity: 0.2;" fill="transparent" r="18" cx="26" cy="26" stroke-dasharray="45.5 90" stroke-dashoffset="0"/>
+							<circle class="progress progress-weight2" stroke="#00a551" stroke-width="2.2" style="stroke-opacity: 1;" fill="transparent" r="18" cx="26" cy="26" stroke-dasharray="45.5 90" stroke-dashoffset="0"/>
+							<defs>
+								<linearGradient id="gradient">
+									<stop offset="30%" stop-color="#ffff" />
+									<stop offset="100%" stop-color="#fff" />
+								</linearGradient>
+							</defs>
+						</svg>
+					</div>
+				</header>
+				<section class="invRight"></section>
+			</inventory>
+		</div>
+	</main>
+
+	<script src="jquery.js"></script>
+</body>
+</html>

@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TattooShopItemArray>
+	<TattooShopItems>
+		<!-- Male Tattoos -->
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_000</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_000_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_SHORT_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_001</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_001_M</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>FACE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_002</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_002_M</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>FACE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_003</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_003_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_004</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_004_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_005</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_005_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_006</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_006_M</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>ARM_LEFT_SHORT_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_007</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_007_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_UPPER_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_008</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_008_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_UPPER_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_009</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_009_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_010</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_010_M</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>ARM_LEFT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_011</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_011_M</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>ARM_LEFT_LOWER_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_012</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_012_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_SHOULDER</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_013</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_013_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_014</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_014_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_015</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_015_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_LOWER</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_016</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_016_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_017</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_017_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_018</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_018_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_019</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_019_M</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>HAND_LEFT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_020</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_020_M</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>HAND_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_021</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_021_M</preset>
+		  <zone>PDZ_RIGHT_LEG</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>LEG_RIGHT_FULL_FRONT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_022</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_022_M</preset>
+		  <zone>PDZ_LEFT_LEG</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>LEG_LEFT_LOWER_BACK</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_023</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_023_M</preset>
+		  <zone>PDZ_LEFT_LEG</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>LEG_LEFT_UPPER_FRONT</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_024</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_024_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>STOMACH_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_025</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_025_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>STOMACH_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_026</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_026_M</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_UPPER</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_027</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_027_M</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>NECK_LEFT_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		
+		<!-- Female Tattoos -->
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_000</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_000_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_SHORT_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_001</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_001_F</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>FACE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_002</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_002_F</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>FACE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_003</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_003_F</preset>
+		  <zone>PDZ_RIGHT_LEG</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>LEG_RIGHT_LOWER_OUTER</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_004</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_004_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_005</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_005_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_006</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_006_F</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>ARM_LEFT_SHORT_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_007</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_007_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_UPPER_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_008</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_008_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_UPPER_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_009</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_009_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_010</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_010_F</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>ARM_LEFT_FULL_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_011</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_011_F</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>ARM_LEFT_LOWER_SLEEVE</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_012</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_012_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>ARM_RIGHT_SHOULDER</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_013</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_013_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_014</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_014_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_015</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_015_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_LOWER</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_016</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_016_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_017</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_017_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_018</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_018_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>CHEST_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_019</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_019_F</preset>
+		  <zone>PDZ_LEFT_ARM</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>HAND_LEFT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_020</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_020_F</preset>
+		  <zone>PDZ_RIGHT_ARM</zone>
+		  <eFacing>TATTOO_RIGHT</eFacing>
+		  <updateGroup>HAND_RIGHT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_021</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_021_F</preset>
+		  <zone>PDZ_RIGHT_LEG</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>LEG_RIGHT_FULL_FRONT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_022</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_022_F</preset>
+		  <zone>PDZ_LEFT_LEG</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>LEG_LEFT_LOWER_BACK</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_023</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_023_F</preset>
+		  <zone>PDZ_LEFT_LEG</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>LEG_LEFT_UPPER_FRONT</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_024</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_024_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>STOMACH_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_025</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_025_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>STOMACH_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_026</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_026_F</preset>
+		  <zone>PDZ_TORSO</zone>
+		  <eFacing>TATTOO_BACK</eFacing>
+		  <updateGroup>BACK_UPPER</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel>TAT_FX_027</textLabel>
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Tat_027_F</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_LEFT</eFacing>
+		  <updateGroup>NECK_LEFT_FULL</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		
+		<!-- Male Top Knot Hair -->
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel />
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Hair_001_M</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>hairOverlay</updateGroup>
+		  <eFaction>TATTOO_MP_FM</eFaction>
+		  <lockHash />
+		</Item>
+		
+		<!-- Female Pixie Hair -->
+		<Item>
+		  <id value="0"/>
+		  <cost value="0"/>
+		  <textLabel />
+		  <collection>mpSecurity_overlays</collection>
+		  <preset>MP_Security_Hair_000_F</preset>
+		  <zone>PDZ_HEAD</zone>
+		  <eFacing>TATTOO_FRONT</eFacing>
+		  <updateGroup>hairOverlay</updateGroup>
+		  <eFaction>TATTOO_MP_FM_F</eFaction>
+		  <lockHash />
+		</Item>
+		
+		<!-- Male T-Shirts -->
+		<Item>
+			<id value="0"/>
+			<cost value="0"/>
+			<textLabel>CLO_FXM_DECL_0</textLabel>
+			<collection>mpSecurity_overlays</collection>
+			<preset>MP_Security_Tee_000_M</preset>
+			<zone>ZONE_TORSO</zone>
+			<updateGroup>torsoDecal</updateGroup>
+			<eFaction>TATTOO_MP_FM</eFaction>
+			<lockHash />
+		</Item>
+		
+		<!-- Female T-Shirts -->
+		<Item>
+			<id value="0"/>
+			<cost value="0"/>
+			<textLabel>CLO_FXF_DECL_0</textLabel>
+			<collection>mpSecurity_overlays</collection>
+			<preset>MP_Security_Tee_000_F</preset>
+			<zone>ZONE_TORSO</zone>
+			<updateGroup>torsoDecal</updateGroup>
+			<eFaction>TATTOO_MP_FM_F</eFaction>
+			<lockHash />
+		</Item>
+		
+	</TattooShopItems>
+</TattooShopItemArray>

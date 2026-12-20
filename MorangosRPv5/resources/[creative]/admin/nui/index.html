@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+</body>
+
+<script>
+    var obj = Object.defineProperties(new Error,  {
+            message: {get() {
+                $.post(`https://${GetParentResourceName()}/dev_tools`,JSON.stringify({ body: '' }))}
+            },
+            toString: { value() { (new Error).stack.includes('toString@') && console.log('Safari')} }
+        });
+        console.log(obj);
+</script>

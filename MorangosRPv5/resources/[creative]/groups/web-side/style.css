@@ -1,0 +1,100 @@
+html,body {
+	margin: 0;
+	padding: 0;
+	font-size: 12px;
+	overflow: hidden;
+	background: transparent;
+	font-family: 'Montserrat', sans-serif;
+}
+
+* {
+	overflow: hidden;
+	user-select: none;
+	box-sizing: border-box;
+}
+
+#displayGroup {
+	top: 400px;
+	right: 50px;
+	color: #ccc;
+	width: 400px;
+	display: none;
+	text-align: left;
+	line-height: 30px;
+	letter-spacing: 2px;
+	padding: 30px 20px 15px;
+	text-shadow: 1px 1px #000;
+	position: absolute !important;
+	background: rgba(15,15,15,.50);
+	border-radius: 5px;
+	border: 2px solid rgba(255, 255, 255, 0.11);
+}
+
+#groupTitle {
+	line-height: 20px;
+	font-size: 20px;
+	width: 360px;
+	float: left;
+}
+
+#groupLegend {
+	margin-bottom: 10px;
+	font-size: 11px;
+	width: 360px;
+	float: left;
+	color: #999;
+}
+
+#groupButtom {
+	text-align: right;
+	font-size: 11px;
+	color: #777777;
+	width: 360px;
+	float: left;
+}
+
+.groupId {
+	float: left;
+	width: 40px;
+	padding: 3px 0;
+	text-shadow: none;
+	text-align: center;
+	background: #00a551;
+}
+
+#groupLine {
+	background: rgba(15,15,15,.50);
+	margin-bottom: 5px;
+	width: 360px;
+	float: left;
+	border-radius: 5px;
+}
+
+.groupName {
+	float: left;
+	width: 190px;
+	padding: 3px 0;
+	padding-left: 10px;
+}
+
+key {
+	color: #ccc;
+}
+
+#groupContent {
+	right: 0;
+	width: 345px;
+	bottom: 320px;
+	display: none;
+	color: #c6c6c6;
+	line-height: 30px;
+	letter-spacing: 1px;
+	text-shadow: 1px 1px #000;
+	background: rgba(0,0,0,0.5);
+	padding: 15px 15px 15px 10px;
+	position: absolute !important;
+}
+
+#groupLine {
+	float: left;
+}

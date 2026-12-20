@@ -1,0 +1,1 @@
+{"instantweather":false,"instanttime":false,"blackout":false,"freeze":false,"mins":27,"hours":17,"tsunami":false,"weather":"FOGGY","dynamic":true}

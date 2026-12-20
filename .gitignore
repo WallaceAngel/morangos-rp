@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+token.json
+server.cfg
+txData/
+cache/
+logs/
+*.sqlite
+*.log
+*.zip
+*.rar
