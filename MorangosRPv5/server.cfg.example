@@ -1,0 +1,12 @@
+# Copie para server.cfg e crie server.local.cfg com os dados novos.
+endpoint_add_tcp "127.0.0.1:30120"
+endpoint_add_udp "127.0.0.1:30120"
+sv_hostname "Morangos Roleplay - Revisao local"
+sets sv_projectName "Morangos Roleplay"
+sets sv_projectDesc "Ambiente de revisao local"
+sets locale "pt-BR"
+sv_maxclients 8
+set onesync on
+sv_scriptHookAllowed 0
+exec server.local.cfg
+exec config/resources.cfg.example

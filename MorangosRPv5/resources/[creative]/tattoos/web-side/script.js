@@ -29,7 +29,7 @@ const TattooStore = {
 
 			$("#items").append(`
 				<div class="item${selected}" tattoo-code="${tattoo.name}" tattoo-category="${category}" tattoo-index="${index}"
-				style="background-image: url('http://131.196.197.73:8080/clothes/tattoo/${TattooStore.sex}/${category}/${tattoo.name}.jpg')"
+				style="background-image: none"
 				>
 				<div class="circle number">${label}</div>
 			`);

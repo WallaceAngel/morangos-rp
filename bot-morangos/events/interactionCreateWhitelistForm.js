@@ -1,4 +1,3 @@
-let hastebin = require('hastebin');
 const {
   EmbedBuilder,
   ActionRowBuilder,
@@ -118,26 +117,24 @@ module.exports = {
           chan.messages.fetch(interaction.message.id).then(async (message) => {
             let a = `${new Date(message.createdTimestamp).toLocaleString('pt-BR')} - ${message.author.username}#${message.author.discriminator}: ${message.attachments.size > 0 ? message.attachments.first().proxyURL : (message.content != "") ? message.content : message.embeds[0].description}`
             if (a.length < 1) a = "Este ALLOWLIST foi encerrado sem interações."
-            hastebin.createPaste(a, {
-              contentType: 'text/plain',
-              server: 'https://hastebin.com'
-            }, {})
-              .then(function (urlToPaste) {
-                const embed = new EmbedBuilder()
-                  .setAuthor({ name: 'Logs ALLOWLIST' })
-                  .setDescription(`📰 ALLOWLIST-Logs preenchida por <@${split[2]}> e APROVADO por <@${interaction.user.id}>\n\nLogs: [**Clique aqui para visualizar o log**](${urlToPaste})`)
-                  .setColor('2f3136')
-                  .setTimestamp();
+            const embed = new EmbedBuilder()
+              .setAuthor({ name: 'Logs ALLOWLIST' })
+              .setDescription(`📰 ALLOWLIST-Logs preenchida por <@${split[2]}> e APROVADO por <@${interaction.user.id}>\n\nLogs: Arquivo de texto anexado.`)
+              .setColor('2f3136')
+              .setTimestamp();
 
-                client.channels.cache.get(client.config.ticket.canalLogs).send({
-                  embeds: [embed]
-                });
+            await client.channels.cache.get(client.config.ticket.canalLogs).send({
+              embeds: [embed],
+              files: [{ attachment: Buffer.from(a, 'utf8'), name: 'registro.txt' }]
+            });
 
-                setTimeout(async () => {
-                  await client.connectionBot.promise().query(client.prepareSQL.prepared('delete', 'white_list'), [{ user_id: member.id }])
-                  message.delete();
-                }, 5000);
-              });
+            setTimeout(async () => {
+              await client.connectionBot.promise().query(client.prepareSQL.prepared('delete', 'white_list'), [{ user_id: member.id }])
+              message.delete();
+            }, 5000);
+          }).catch(error => {
+            console.error('Falha ao registrar o atendimento:', error.message);
+            interaction.followUp({ content: 'Não foi possível arquivar o registro.', ephemeral: true }).catch(console.error);
           });
         }
         if (split[1] == 'reprovar') {
@@ -154,26 +151,24 @@ module.exports = {
           chan.messages.fetch(interaction.message.id).then(async (message) => {
             let a = `${new Date(message.createdTimestamp).toLocaleString('pt-BR')} - ${message.author.username}#${message.author.discriminator}: ${message.attachments.size > 0 ? message.attachments.first().proxyURL : (message.content != "") ? message.content : message.embeds[0].description}`
             if (a.length < 1) a = "Este ALLOWLIST foi encerrado sem interações."
-            hastebin.createPaste(a, {
-              contentType: 'text/plain',
-              server: 'https://hastebin.com'
-            }, {})
-              .then(function (urlToPaste) {
-                const embed = new EmbedBuilder()
-                  .setAuthor({ name: 'Logs ALLOWLIST' })
-                  .setDescription(`📰 ALLOWLIST-Logs preenchida por <@${split[2]}> e REPROVADA por <@${interaction.user.id}>\n\nLogs: [**Clique aqui para visualizar o log**](${urlToPaste})`)
-                  .setColor('2f3136')
-                  .setTimestamp();
+            const embed = new EmbedBuilder()
+              .setAuthor({ name: 'Logs ALLOWLIST' })
+              .setDescription(`📰 ALLOWLIST-Logs preenchida por <@${split[2]}> e REPROVADA por <@${interaction.user.id}>\n\nLogs: Arquivo de texto anexado.`)
+              .setColor('2f3136')
+              .setTimestamp();
 
-                client.channels.cache.get(client.config.ticket.canalLogs).send({
-                  embeds: [embed]
-                });
+            await client.channels.cache.get(client.config.ticket.canalLogs).send({
+              embeds: [embed],
+              files: [{ attachment: Buffer.from(a, 'utf8'), name: 'registro.txt' }]
+            });
 
-                setTimeout(async () => {
-                  await client.connectionBot.promise().query(client.prepareSQL.prepared('delete', 'white_list'), [{ user_id: split[2] }])
-                  message.delete();
-                }, 5000);
-              });
+            setTimeout(async () => {
+              await client.connectionBot.promise().query(client.prepareSQL.prepared('delete', 'white_list'), [{ user_id: split[2] }])
+              message.delete();
+            }, 5000);
+          }).catch(error => {
+            console.error('Falha ao registrar o atendimento:', error.message);
+            interaction.followUp({ content: 'Não foi possível arquivar o registro.', ephemeral: true }).catch(console.error);
           });
         }
         if (split[1] == 'liberarEntrevista') {

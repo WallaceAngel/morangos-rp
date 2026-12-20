@@ -5,12 +5,12 @@ lua54 "yes"
 ui_page "web-side/index.html"
 
 client_scripts {
-	"@vrp/lib/Utils.lua",
+	"@vrp/lib/utils.lua",
 	"client-side/*"
 }
 
 server_scripts {
-	"@vrp/lib/Utils.lua",
+	"@vrp/lib/utils.lua",
 	"server-side/*"
 }
 

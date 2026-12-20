@@ -1,0 +1,3 @@
+# Copie para server.local.cfg, mantido fora do Git.
+sv_licenseKey "SUBSTITUA_PELA_CHAVE_CFX"
+set mysql_connection_string "mysql://morangos:SUBSTITUA_A_SENHA@127.0.0.1/creative?charset=utf8mb4"

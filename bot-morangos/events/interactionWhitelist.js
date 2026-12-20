@@ -74,7 +74,7 @@ module.exports = {
             if (!retWhiteList[0].hex) {
                 await chan.bulkDelete(99).then(messages => console.log(`Foram deletadas ${messages.size} mensagens do canal ${interaction.channelId} de WL`))
                 allowSendPermissionUser(interaction, retWhiteList[0].user_id, true)
-                interaction.channel.send(client.embeds.allowlistEmbeds.allowlistQuestionEmbed(retWhiteList[0].user_id, { question: '**Identidade:**\n\n> **Qual sua Steam HEX apresentada no Jogo**❔\n\n_Dica: Você pode obter ao tentar entrar no servidor:_\n**connect 131.196.197.73:30120**\n\n• Você possui 5 minutos para responder ⏲️\n• Somente você e o bot possuem acesso a este canal 🔐\n\n• Se falhar, terá que refazer a whitelist!' })).then(() => {
+                interaction.channel.send(client.embeds.allowlistEmbeds.allowlistQuestionEmbed(retWhiteList[0].user_id, { question: '**Identidade:**\n\n> **Qual sua Steam HEX apresentada no Jogo**❔\n\n_Dica: Você pode obter ao tentar entrar no servidor:_\n**Pesquise por Morangos Roleplay na lista de servidores.**\n\n• Você possui 5 minutos para responder ⏲️\n• Somente você e o bot possuem acesso a este canal 🔐\n\n• Se falhar, terá que refazer a whitelist!' })).then(() => {
                     interaction.channel.awaitMessages(paramAwaitMessage(filter, 300000)).then(collected => {
                         allowSendPermissionUser(interaction, retWhiteList[0].user_id, false)
                         var hex = collected.first().content;

@@ -14,7 +14,6 @@ server_scripts {
 }
 
 files {
-    'index.html',
     'web-side/*',
     'web-side/**/*',
 }                            

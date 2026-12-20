@@ -3,7 +3,7 @@
 # Revisar dependências antes de habilitar: ensure loadingScreen
 ensure chat
 ensure sessionmanager
-# Revisar dependências antes de habilitar: ensure oxmysql
+ensure oxmysql
 ensure vrp_oxmysql
 ensure vrp
 
@@ -15,16 +15,16 @@ ensure vehcontrol
 ensure logsystem
 ensure PolyZone
 ensure notebook
-ensure recording
+# Recurso ausente na revisão: recording
 
-ensure [addons]
+# Recurso ausente na revisão: [addons]
 ensure luckywheel
 
-ensure dismantled
+# Recurso ausente na revisão: dismantled
 
-ensure sks_animacoes
-ensure AIControl
-ensure refem
+# Recurso ausente na revisão: sks_animacoes
+# Recurso ausente na revisão: AIControl
+# Recurso ausente na revisão: refem
 ensure banco_k
 ensure taxi
 ensure drugs

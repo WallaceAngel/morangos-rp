@@ -166,7 +166,7 @@ $(document).on('click', ".category", function () {
 			idColor = (!Array.isArray(item.lTexture)) ? 0 : item.lTexture[0]
 			$('section').append(`
 		<div class="item" id="clothe${item.item}" data-type="${typesClothes}" data-id="${idTypesClothes[typesClothes]}" data-item="${item.item}" data-texture="${idColor}"
-			style="background-image: url('http://131.196.197.73:8080/clothes/${idTypesClothes[typesClothes]}/${currentSex}/${item.item}_${idColor}.jpg')">
+			style="background-image: none">
 			<div class="circle number">${cont}</div>
 		</div>
 		`)
@@ -213,7 +213,7 @@ kClothes = {
 					$('.colors-content').append(`
 					<div class="color-item" id="color${idColor}"
 						data-number="${idColor}"
-						style="background-image: url('http://131.196.197.73:8080/clothes/${containers.data('id')}/${currentSex}/${$('.active-item').data('item')}_${idColor}.jpg')">
+						style="background-image: none">
 					</div>
 				`);
 				}

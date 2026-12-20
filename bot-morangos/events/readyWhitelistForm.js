@@ -30,7 +30,7 @@ module.exports = {
           
           \`ATENÇÃO A SEGUIR:\`
 
-          • Primeiramente, antes de iniciar a **ALLOWLIST**, você deve fazer uma tentativa de entrada (Pesquisar por: \`Morangos Roleplay\` ou Conectar pelo F8: \`connect 131.196.197.73:30120\`) na cidade para ser informado a sua Steam HEX no inicío do preenchimento.
+          • Primeiramente, antes de iniciar a **ALLOWLIST**, você deve fazer uma tentativa de entrada (Pesquisar por: \`Morangos Roleplay\`) na cidade para ser informado a sua Steam HEX no inicío do preenchimento.
           • O formulário contém 11 (onze) questões sobre *Roleplay* e um texto referente a história do seu personagem.
           • A história do seu personagem deve ser totalmente feita por VOCÊ, sendo assim cópias não serão aceitas, caso ocorra sua **ALLOWLIST** será reprovada automaticamente.
           • A sua história deve conter no máximo **4000 CARACTERES**, não envie qualquer tipo de imagem ou link durante a sua **ALLOWLIST** isso pode acarretar em reprovação automática.

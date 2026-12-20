@@ -4,6 +4,7 @@ node_modules/
 !.env.example
 token.json
 server.cfg
+server.local.cfg
 txData/
 cache/
 logs/
