@@ -1,6 +1,6 @@
 # Morangos RP
 
-Servidor brasileiro de **GTA V Roleplay** para FiveM, desenvolvido durante a pandemia. Este acervo reúne os recursos do servidor, a estrutura do banco de dados e o código do bot do Discord.
+Servidor brasileiro de **GTA V Roleplay** para FiveM, desenvolvido durante a pandemia. O servidor original foi testado e era funcional, conforme confirmado por seus desenvolvedores. Este acervo reúne os recursos do servidor, a estrutura do banco de dados e o código do bot do Discord.
 
 ## Créditos
 
@@ -10,7 +10,7 @@ Servidor brasileiro de **GTA V Roleplay** para FiveM, desenvolvido durante a pan
 
 ## Sobre esta cópia
 
-Uma versão anterior do servidor circulou fora da distribuição dos autores e pode conter arquivos maliciosos. Esta é uma cópia de revisão preparada a partir do backup fornecido pelo proprietário. O funcionamento integral desta cópia ainda precisa ser validado em ambiente isolado.
+Uma versão anterior do servidor circulou fora da distribuição dos autores e pode conter arquivos maliciosos. Esta é a versão sanitizada do backup disponibilizado pelo proprietário. A revisão estática foi concluída, e o funcionamento integral desta publicação ainda precisa ser confirmado com as dependências e a configuração atuais no FiveM.
 
 - Credenciais e webhooks encontrados na triagem foram substituídos por valores de exemplo.
 - Backups compactados, dependências instaladas, inicializadores, banco com registros e arquivos locais de desenvolvimento foram excluídos. Os arquivos SQL de estrutura foram preservados.
